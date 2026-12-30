@@ -155,9 +155,9 @@
         <a href="./index.html" class="back-link">go back</a>
 
         <nav class="project-nav">
-            <a class="project-link" onclick="showProject('project6')">P.S. Estate Sales</a>
-            <a class="project-link" onclick="showProject('project0')">Tribe</a>
+            <a class="project-link" onclick="showProject('project7')">Lettuce</a>
             <a class="project-link" onclick="showProject('project5')">Animood</a>
+            <a class="project-link" onclick="showProject('project0')">Tribe</a>
             <a class="project-link" onclick="showProject('project1')">Paddle Home Before Dark</a>
             <a class="project-link" onclick="showProject('project2')">B1F Junk Shop</a>
             <a class="project-link" onclick="showProject('project3')">Japan Junk Journal</a>
@@ -169,6 +169,30 @@
                 <p>^</p>
                 <br>
                 <p>Select a project above</p>
+            </div>
+
+            <div id="project7" class="project">
+                <div class="project-info">
+                    <h3>Lettuce</h3>
+                    <p>Lettuce is a drone simulator in C++17 to develop and test autonomous 
+                    flight software. Teams of aircraft can plan routes, search for a target 
+                    and drop supplies/payloads, while handling wind, GPS loss, radio dropouts, 
+                    and engine failures.</p>
+                    <p>The aircraft fly on noisy sensor data using an extended Kalman filter, 
+                    just as a real one would. I trained an object detector on drone photos, run
+                    it in C++, and use its measured accuracy in the simulated searches. Across 200 
+                    simulated searches, teams of 3 delivered supplies 93.5% of the time, typically 
+                    in under 5 minutes. Every change is tested against hundreds of randomized flights. </p>
+                    <p>I'm now designing a 3D-printed quadcopter with a Raspberry Pi 5 to test the 
+                    software in the real world.</p>
+                    <div class="project-links">
+                        <a href="https://mschlaff.github.io/lettuce/" target="_blank">View Live</a>
+                        <a href="https://github.com/mschlaff/lettuce" target="_blank">Github</a>
+                    </div>
+                </div>
+                <div class="project-image">
+                    <img src="https://github.com/mschlaff/lettuce/raw/main/docs/replay-console.png" style="width:95%">
+                </div>
             </div>
 
             <div id="project6" class="project">
